@@ -6,7 +6,7 @@ export const products: Product[] = [
     name: "Wireless Headphones",
     price: 1999,
     category: "Electronics",
-    image: "https://placehold.co/400x300?text=Headphones",
+    image: "/images/headphones.png",
     inStock: true,
   },
   {
@@ -14,7 +14,7 @@ export const products: Product[] = [
     name: "Smart Watch",
     price: 2999,
     category: "Electronics",
-    image: "https://placehold.co/400x300?text=Smart+Watch",
+    image: "/images/smart_watch.png",
     inStock: true,
   },
   {
@@ -22,7 +22,7 @@ export const products: Product[] = [
     name: "Laptop",
     price: 45000,
     category: "Electronics",
-    image: "https://placehold.co/400x300?text=Laptop",
+    image: "/images/laptop.png",
     inStock: true,
   },
   {
@@ -30,7 +30,7 @@ export const products: Product[] = [
     name: "Running Shoes",
     price: 2499,
     category: "Fashion",
-    image: "https://placehold.co/400x300?text=Shoes",
+    image: "/images/running_shoes.png",
     inStock: false,
   },
   {
@@ -38,7 +38,7 @@ export const products: Product[] = [
     name: "Backpack",
     price: 1499,
     category: "Fashion",
-    image: "https://placehold.co/400x300?text=Backpack",
+    image: "/images/backpack.png",
     inStock: true,
   },
 ];
